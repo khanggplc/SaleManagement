@@ -1,0 +1,15 @@
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\bin\Debug\net10.0\SalesManagement.Application.deps.json
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\bin\Debug\net10.0\SalesManagement.Application.dll
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\bin\Debug\net10.0\SalesManagement.Application.pdb
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\bin\Debug\net10.0\SalesManagement.Domain.dll
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\bin\Debug\net10.0\SalesManagement.Domain.pdb
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesManagement.Application.csproj.AssemblyReference.cache
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesManagement.Application.AssemblyInfoInputs.cache
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesManagement.Application.AssemblyInfo.cs
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesMan.0A0B8F87.Up2Date
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesManagement.Application.dll
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\refint\SalesManagement.Application.dll
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\SalesManagement.Application.pdb
+C:\Users\khang\source\repos\SalesManagement\SalesManagement.Application\obj\Debug\net10.0\ref\SalesManagement.Application.dll

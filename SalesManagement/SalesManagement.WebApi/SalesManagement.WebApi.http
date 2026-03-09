@@ -1,0 +1,6 @@
+@SalesManagement.WebApi_HostAddress = http://localhost:5210
+
+GET {{SalesManagement.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
